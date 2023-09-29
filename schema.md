@@ -83,4 +83,4 @@
 
 + `listing_id` references `listings`
 + `user_id` references `users`
-+ index on [`listing_id`, `user_id`] unique: true
++ index on `[listing_id, user_id]` unique: true
