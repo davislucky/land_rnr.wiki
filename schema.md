@@ -60,8 +60,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-`listing_id` references `listings`
-`user_id` references `users`
++ `listing_id` references `listings`
++ `user_id` references `users`
 
 # `reviews`
 
