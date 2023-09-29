@@ -4,7 +4,7 @@ Welcome to the Land RnR wiki!
 
 [Land RnR Heroku]()
 
-+ [MVP List](mvp-list)
++ [Feature List](feature-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
