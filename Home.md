@@ -1,6 +1,6 @@
 Welcome to the Land RnR wiki!
 
-# Land RnR Proposal
+# Land RnR Design Documents
 
 [Land RnR Heroku]()
 
