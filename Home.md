@@ -6,7 +6,7 @@ Welcome to the Land RnR wiki!
 
 + [Feature List](feature-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Back-end Routes](back-end-routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
