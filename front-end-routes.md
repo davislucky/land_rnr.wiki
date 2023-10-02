@@ -1,4 +1,25 @@
 # Front end routes
 
-* `/`
- *`Splash`
+- `/`
+  - `ListingsIndex`
+    - `ListingIndexItem`
+- `/signup`
+  - `SessionForm`
+- `/login`
+  - `SessionForm`
+- `/users/:userId`
+  - `ProfileComponent`
+  - `HostListingsIndex`
+    - `HostListingItem`
+  - `UserBookingsIndex`
+    - `UserBookingItem`
+- `/listings/:listingId`
+  - `ListingShow`
+- `/bookings/new`
+  - `BookingForm`
+- `/bookings/:bookingId/edit`
+  - `BookingForm`
+- `/reviews/new`
+  - `ReviewForm`
+- `/reviews/edit`
+  - `ReviewForm`
