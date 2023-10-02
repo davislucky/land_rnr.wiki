@@ -1,4 +1,4 @@
 # Front end routes
 
-+ `/`
-++ `home`
+* `/`
+** `Splash`
