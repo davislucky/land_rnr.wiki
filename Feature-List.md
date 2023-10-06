@@ -9,8 +9,6 @@
 
 ## Listings (10/9, 2 days)
   * Users can look through listings index (regardless of login status)
-  * Users can post listings if they are logged in
-  * Users can edit their listings if they are logged in
 
 ## Bookings (10/11, 2 days)
   * Logged-in users can create booking(s)
