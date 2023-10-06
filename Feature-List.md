@@ -1,10 +1,26 @@
-# New account creation, login, and guest/demo login (10/7, 2 days)
+#Feature List
+
+## New account creation, login, and guest/demo login (10/7, 2 days)
   * Users can sign up, sign in, and log out
   * Users can use a demo login to try the site
   * Users can't reserve listings without logging in
-+ Feature 1: Listings - CRUD
-+ Feature 2: Reservations - CRUD
-+ Feature 3: Locations - Google Maps
-+ Feature 4: Reviews - CRUD
-+ Bonus: Experiences
-+ Bonus: User/Host profiles
+
+## Listings (10/9, 2 days)
+  * Users can look through listings index (regardless of login status)
+  * Users can post listings if they are logged in
+  * Users can edit their listings if they are logged in
+
+## Reservations
+  * Logged-in users can reserve listings
+  * Logged-in users can edit their reservation(s)
+
+## Locations - Google Maps
+  * Users can filter the listings index by location
+  * Users can use an interactive, embedded map to see where listings are located
+
+## Reviews 
+  * Logged-in users can write reviews on listings they have reserved previously
+
+## Bonus - User/Host profiles
+  * Logged-in customers can see their profile which contains information about listings they have reserved
+  * Users can navigate to a host's profile page which contains information on that host's listings/reviews
