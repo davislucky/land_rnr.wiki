@@ -52,6 +52,9 @@
 | `work_space`           | boolean       | not null                       |
 
 + `host_id` references `users`
++ `has_many :reviews`
++ `belongs_to :user`
++ `has_many :bookings`
 
 
 # `bookings`
@@ -59,8 +62,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `check_in`      | date          | not null, indexed              |
-| `check_out`     | date          | not null, indexed              |
+| `check_in`      | date          | not null                       |
+| `check_out`     | date          | not null                       |
 | `num_guests`    | integer       | not null                       |
 | `listing_id`    | integer       | not null, indexed, foreign key |
 | `user_id`       | integer       | not null, indexed, foreign key |
@@ -69,6 +72,8 @@
 
 + `listing_id` references `listings`
 + `user_id` references `users`
++ `belongs_to :user`
++ `belongs_to :listing`
 
 # `reviews`
 
@@ -90,4 +95,5 @@
 
 + `listing_id` references `listings`
 + `user_id` references `users`
-+ index on `[listing_id, user_id]` unique: true
++ index on `[listing_id, user_id] unique: true`
++ `belongs_to :user`
