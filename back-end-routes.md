@@ -25,7 +25,6 @@
 + `PATCH /api/bookings/:id` - edits a booking
 
 ## `reviews`
-+ `GET /api/reviews/:listing_id` - returns all reviews for a specific listing
 + `POST /api/reviews` - creates a review
 + `PATCH /api/reviews/:id` - edits a review
 + `DELETE /api/reviews/:id` - deletes a review
