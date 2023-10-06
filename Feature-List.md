@@ -10,17 +10,20 @@
   * Users can post listings if they are logged in
   * Users can edit their listings if they are logged in
 
-## Reservations
+## Reservations (10/11, 2 days)
   * Logged-in users can reserve listings
   * Logged-in users can edit their reservation(s)
 
-## Locations - Google Maps
+## Locations - Google Maps (10/13, 2 days)
   * Users can filter the listings index by location
   * Users can use an interactive, embedded map to see where listings are located
 
-## Reviews 
+## Reviews (10/15, 2 days)
   * Logged-in users can write reviews on listings they have reserved previously
 
-## Bonus - User/Host profiles
+## Search listings (10/17, 2 days)
+  * Users can filter the listings index based on given criteria
+
+## Bonus - User/Host profiles (10/19, 1 day)
   * Logged-in customers can see their profile which contains information about listings they have reserved
   * Users can navigate to a host's profile page which contains information on that host's listings/reviews
