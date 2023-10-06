@@ -2,7 +2,7 @@ Welcome to the Land RnR wiki!
 
 # Land RnR Design Documents
 
-Land RnR, an Airbnb clone, is a retail application that allows users to rent, host, and review listed properties.
+Land RnR, an Airbnb clone, is a retail application that allows users to book, host, and review listed properties.
 
 [Land RnR Heroku]()
 
