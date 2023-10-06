@@ -41,21 +41,13 @@
         id: 11,
         username: "blue_macaw",
         email: "bluebird@chirps.com",
-        bio: "sample bio text",
-        passwordDigest: "13poijasdoif14$:LKJ",
-        sessionToken: "urlsafe_base64",
-        createdAt: "YYYY-MM-DDTHH:mm:ss.sssZ",
-        updatedAt: "YYYY-MM-DDTHH:mm:ss.sssZ"
+        bio: "sample bio text"
       },
       25: {
         id: 25,
         username: "cowboysfan34",
         email: "jerryjones@dallas.com",
-        bio: "sample bio text",
-        passwordDigest: "13poijasdoif14$:LKJ",
-        sessionToken: "urlsafe_base64",
-        createdAt: "YYYY-MM-DDTHH:mm:ss.sssZ",
-        updatedAt: "YYYY-MM-DDTHH:mm:ss.sssZ"
+        bio: "sample bio text"
       }
     },
     bookings: {
