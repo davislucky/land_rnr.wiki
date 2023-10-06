@@ -9,8 +9,6 @@
   - `SessionForm`
 - `/users/:userId`
   - `ProfileComponent`
-  - `HostListingsIndex`
-    - `HostListingItem`
   - `UserBookingsIndex`
     - `UserBookingItem`
 - `/listings/:listingId`
