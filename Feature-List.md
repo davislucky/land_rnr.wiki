@@ -5,24 +5,24 @@
 ## New account creation, login, and guest/demo login (10/7, 2 days)
   * Users can sign up, sign in, and log out
   * Users can use a demo login to try the site
-  * Users can't reserve listings without logging in
+  * Users can't book listings without logging in
 
 ## Listings (10/9, 2 days)
   * Users can look through listings index (regardless of login status)
   * Users can post listings if they are logged in
   * Users can edit their listings if they are logged in
 
-## Reservations (10/11, 2 days)
-  * Logged-in users can create reservations
-  * Logged-in users can edit their reservation(s)
-  * Logged-in user can delete their reservation(s)
+## Bookings (10/11, 2 days)
+  * Logged-in users can create booking(s)
+  * Logged-in users can edit their booking(s)
+  * Logged-in user can delete their booking(s)
 
 ## Locations - Google Maps (10/13, 2 days)
   * Users can filter the listings index by location
   * Users can use an interactive, embedded map to see where listings are located
 
 ## Reviews (10/15, 2 days)
-  * Logged-in users can write, edit, or delete reviews on listings they have reserved previously
+  * Logged-in users can write, edit, or delete reviews on listings they have booked previously
 
 ## Search listings (10/17, 2 days)
   * Users can filter the listings index based on given criteria
